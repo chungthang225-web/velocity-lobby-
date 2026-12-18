@@ -15,7 +15,7 @@ app.listen(process.env.PORT || 3000, () => {
 })
 
 // ===== CHỈNH THÔNG TIN SERVER Ở ĐÂY =====
-const HOST = 'novacitadel302.mcsh.gg'   // Domain server
+const HOST = 'shadowrealm-smp.mcsh.gg'   // Domain server
 const PORT = 25565                       // Port server
 const USERNAME = 'BOT1'                  // Tên bot trong game, đặt tùy ý
 
